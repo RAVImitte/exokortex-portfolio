@@ -1,9 +1,9 @@
 {
   "slug": "dynamicmockserver",
   "title": "DynamicMockServer",
-  "summary": "DynamicMockServer is a software project.",
+  "summary": "This server provides a dynamic REST API that can be configured through a JSON file. It's designed to support Android app development by allowing quick creation of new endpoints without server restarts. 1. Install Node.js if you haven't already 2. Install dependencies: 3. Start the server:",
   "stack": [
-    "TypeScript"
+    "express"
   ],
   "sourceUrl": "https://github.com/RAVImitte/DynamicMockServer"
 }

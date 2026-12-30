@@ -1,0 +1,9 @@
+{
+  "slug": "exokortex",
+  "title": "exokortex",
+  "summary": "Your portfolio, kept up to date while you work. ExoKortex watches the places your work lives (GitHub, Hugging Face, Kaggle, and Google Colab), explains what changed in plain words, and asks you before anything new goes on your portfolio. When you approve, it opens a pull request on your portfolio repository. You merge it. Your existing CI deploys it. It uses your own AI key, so you choose the mode",
+  "stack": [
+    "typescript"
+  ],
+  "sourceUrl": "https://github.com/RAVImitte/exokortex"
+}

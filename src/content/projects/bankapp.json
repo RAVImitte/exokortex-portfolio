@@ -1,0 +1,10 @@
+{
+  "slug": "bankapp",
+  "title": "BankApp",
+  "summary": "This project was bootstrapped with Create React App. In the project directory, you can run: Runs the app in the development mode.\\ Open http://localhost:3000 to view it in your browser.",
+  "stack": [
+    "@testing-library/react",
+    "react"
+  ],
+  "sourceUrl": "https://github.com/RAVImitte/BankApp"
+}

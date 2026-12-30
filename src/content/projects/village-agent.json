@@ -1,0 +1,9 @@
+{
+  "slug": "village-agent",
+  "title": "village-agent",
+  "summary": "Local-first Clash of Clans helper for Android via ADB. It farms loot, starts builder upgrades, and attacks, with a small settings window for unattended/background runs. Automating live Clash of Clans violates Supercell’s Terms of Service. Use this only on accounts you accept may be banned. ADB and Tesseract default to the sibling ACBot tools: - ..\\ACBot Basic v1.7.4\\Tools\\adb\\adb.exe",
+  "stack": [
+    "TypeScript"
+  ],
+  "sourceUrl": "https://github.com/RAVImitte/village-agent"
+}
