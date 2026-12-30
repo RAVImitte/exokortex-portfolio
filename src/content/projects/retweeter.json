@@ -1,0 +1,9 @@
+{
+  "slug": "retweeter",
+  "title": "Retweeter",
+  "summary": "A bot which comes handy to retweet a bulk number of recent posts in Twitter with a given “hashtag” as reference. - This bot is made using python with selenium library.",
+  "stack": [
+    "TypeScript"
+  ],
+  "sourceUrl": "https://github.com/RAVImitte/Retweeter"
+}

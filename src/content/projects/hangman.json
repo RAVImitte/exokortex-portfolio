@@ -1,0 +1,9 @@
+{
+  "slug": "hangman",
+  "title": "Hangman",
+  "summary": "A fun word-guessing game where players try to discover a hidden word one letter at a time. Guess the word correctly before you run out of attempts! - 🎯 Word Guessing: Guess the hidden word by entering letters. - ❤️ Limited Attempts: Every incorrect guess brings you closer to losing. - 📊 Progress Tracking: Track guessed letters and remaining attempts.",
+  "stack": [
+    "TypeScript"
+  ],
+  "sourceUrl": "https://github.com/RAVImitte/Hangman"
+}

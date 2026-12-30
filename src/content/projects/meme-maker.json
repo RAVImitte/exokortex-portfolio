@@ -1,0 +1,10 @@
+{
+  "slug": "meme-maker",
+  "title": "MeMe-Maker",
+  "summary": "A React app that lets you pick popular meme templates, add custom captions, generate the finished image, and download it. Live demo: https://ravi-mitte.netlify.app/ - Load a gallery of popular meme templates from the Imgflip API - Click a template to open the caption editor",
+  "stack": [
+    "@testing-library/react",
+    "react"
+  ],
+  "sourceUrl": "https://github.com/RAVImitte/MeMe-Maker"
+}

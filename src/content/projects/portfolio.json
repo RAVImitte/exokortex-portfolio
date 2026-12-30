@@ -1,0 +1,11 @@
+{
+  "slug": "portfolio",
+  "title": "portfolio",
+  "summary": "Decision-led engineering portfolio. The site root is the backend edition. The Android edition stays at /android, unchanged, and is no longer the front door. React 19 + TypeScript, built with Vite. No CSS framework, no animation library. Node ^20.19.0 or =22.12.0 (Vite 8). Check with node -v.",
+  "stack": [
+    "react",
+    "typescript",
+    "vite"
+  ],
+  "sourceUrl": "https://github.com/RAVImitte/portfolio"
+}
